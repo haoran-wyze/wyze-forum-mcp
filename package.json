@@ -1,0 +1,25 @@
+{
+  "name": "wyze-forum-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Wyze Forum (forums.wyze.com)",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "wyze-forum-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
